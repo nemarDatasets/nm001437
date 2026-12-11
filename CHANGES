@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Converted preprocessed 512 Hz 6-channel facial/submental sEMG recordings (20 participants x 5 sessions x 100 words, 11.1111 h) from Figshare doi:10.6084/m9.figshare.33335820.v2 (Version 2, CC-BY-4.0) to 24-bit BDF BIDS-EMG format.

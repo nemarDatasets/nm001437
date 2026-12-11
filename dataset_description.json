@@ -1,0 +1,38 @@
+{
+  "Name": "Surface EMG Dataset for Silent Speech Recognition",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Hyeseong Jeon",
+    "Jangjay Sohn",
+    "Sungmin Jung",
+    "Taehee Kim",
+    "Chang-Hwan Im"
+  ],
+  "HowToAcknowledge": "Please cite Hyeseong Jeon, Jangjay Sohn, Sungmin Jung, Taehee Kim, and Chang-Hwan Im (2026), 'Surface EMG Dataset for Silent Speech Recognition', Figshare (https://doi.org/10.6084/m9.figshare.33335820.v2), and the associated preprint (https://doi.org/10.21203/rs.3.rs-10426456/v1).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21203/rs.3.rs-10426456/v1"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.33335820.v2",
+      "DOI": "10.6084/m9.figshare.33335820.v2",
+      "Version": "2"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream BioSemi sEMG preprocessing pipeline (Jeon et al., 2026)",
+      "Description": "Second-order Butterworth notch filter and 20-210 Hz bandpass filter applied to 2048 Hz 6-channel facial/submental sEMG, followed by downsampling to 512 Hz and segmentation into 4 s (2048-sample) silent articulation trials."
+    },
+    {
+      "Name": "nemar-digestion-framework BIDS-EMG converter",
+      "Description": "Converted all 20 S01.mat..S20.mat files (5 sessions x 100 words per participant) and Word_List.csv into 24-bit BDF BIDS-EMG recordings with events.tsv/events.json."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study and its experimental protocol were approved by the Institutional Review Board (IRB) of Hanyang University, Republic of Korea (IRB No. HYUIRB-202408-007-3). Written informed consent was obtained from all participants before the experimental procedures and data collection."
+  ]
+}

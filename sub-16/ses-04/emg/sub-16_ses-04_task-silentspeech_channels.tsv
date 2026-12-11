@@ -1,0 +1,7 @@
+name	type	units	sampling_frequency	low_cutoff	high_cutoff	reference	description	status
+EMG1	EMG	uV	512	20	210	NasalSidewall	Facial/submental surface EMG channel 1 (BioSemi ActiveTwo, referenced to nasal sidewall)	good
+EMG2	EMG	uV	512	20	210	NasalSidewall	Facial/submental surface EMG channel 2 (BioSemi ActiveTwo, referenced to nasal sidewall)	good
+EMG3	EMG	uV	512	20	210	NasalSidewall	Facial/submental surface EMG channel 3 (BioSemi ActiveTwo, referenced to nasal sidewall)	good
+EMG4	EMG	uV	512	20	210	NasalSidewall	Facial/submental surface EMG channel 4 (BioSemi ActiveTwo, referenced to nasal sidewall)	good
+EMG5	EMG	uV	512	20	210	NasalSidewall	Facial/submental surface EMG channel 5 (BioSemi ActiveTwo, referenced to nasal sidewall)	good
+EMG6	EMG	uV	512	20	210	NasalSidewall	Facial/submental surface EMG channel 6 (BioSemi ActiveTwo, referenced to nasal sidewall)	good

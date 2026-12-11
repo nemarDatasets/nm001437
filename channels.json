@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Reference electrode location on nasal sidewall"
+  },
+  "description": {
+    "Description": "Facial/submental surface EMG channel placement description"
+  }
+}

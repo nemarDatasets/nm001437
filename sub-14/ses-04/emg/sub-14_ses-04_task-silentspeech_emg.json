@@ -1,0 +1,33 @@
+{
+  "TaskName": "silentspeech",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": {
+    "ButterworthNotch": {
+      "Description": "Second-order Butterworth notch filter applied by upstream authors to suppress power-line interference"
+    },
+    "ButterworthBandpass": {
+      "LowCutoffHz": 20.0,
+      "HighCutoffHz": 210.0,
+      "FilterOrder": 2,
+      "Description": "Second-order Butterworth bandpass filter (20-210 Hz) followed by downsampling from 2048 Hz to 512 Hz"
+    }
+  },
+  "RecordingDuration": 400.0,
+  "RecordingType": "discontinuous",
+  "EMGReference": "nasal sidewall",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Six adhesive surface electrodes positioned across the facial and submental regions to record articulatory muscle activity during silent speech, referenced to a single electrode on the nasal sidewall (Jeon et al., Figshare 33335820.v2).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 6,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Silent articulation of 100 target English words (4 s articulation window per word following fixation cross and auditory start/stop cues) across 5 sessions.",
+  "ManufacturersModelName": "ActiveTwo",
+  "InstitutionName": "Hanyang University",
+  "HardwareFilters": "n/a"
+}

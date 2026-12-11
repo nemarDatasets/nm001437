@@ -1,0 +1,11 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "sex": {
+    "Description": "Per-participant biological sex not released in S01.mat..S20.mat (cohort aggregate: 12 males, 8 females)"
+  },
+  "age": {
+    "Description": "Per-participant age not released in S01.mat..S20.mat (cohort aggregate: 20-29 years, mean 24.6 +/- 2.28 years)"
+  }
+}
