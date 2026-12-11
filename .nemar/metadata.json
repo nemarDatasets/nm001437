@@ -1,0 +1,100 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hyeseong Jeon": {
+      "orcid": "0009-0006-8098-141X",
+      "affiliations": [
+        {
+          "name": "Hanyang University"
+        }
+      ]
+    },
+    "Jangjay Sohn": {
+      "orcid": "0000-0001-6095-0831"
+    },
+    "Sungmin Jung": {
+      "orcid": "0009-0007-5478-3011"
+    },
+    "Taehee Kim": {
+      "orcid": "0009-0006-2166-9354"
+    },
+    "Chang-Hwan Im": {
+      "orcid": "0000-0003-3795-3318",
+      "affiliations": [
+        {
+          "name": "Hanyang University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.33335820.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.21203/rs.3.rs-10426456/v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001437",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001437",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Surface EMG Dataset for Silent Speech Recognition",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "352 MB (101 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains preprocessed 6-channel facial and submental surface electromyography (sEMG) recordings acquired during silent articulation of 100 English words by 20 healthy adults, with 5 sessions per participant and 10,000 four-second trials in total. It is intended for developing silent speech interfaces and recognition algorithms. The data are converted to BIDS-EMG (24-bit BDF) with word-level event annotations from an upstream Figshare release.",
+  "methods_description": "Signals were recorded with a BioSemi ActiveTwo system at 2048 Hz from 6 facial/submental electrodes referenced to the nasal sidewall. Upstream processing applied a 2nd-order Butterworth notch filter and a 20-210 Hz bandpass filter, downsampled to 512 Hz, and segmented into 4 s trials. Each participant completed 5 sessions of 100 silently articulated words.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Speech",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Facial Muscles",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "silent speech recognition"
+    },
+    {
+      "term": "silent speech interface"
+    },
+    {
+      "term": "BIDS-EMG"
+    }
+  ],
+  "source_hash": "125486e269c60837abb1dafa3d491eac22c6f958f6dc1dfbcfc682effbc5d79b"
+}
