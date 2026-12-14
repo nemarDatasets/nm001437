@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Surface EMG Dataset for Silent Speech Recognition",
+  "description": "This dataset contains preprocessed 6-channel facial and submental surface electromyography (sEMG) recordings from 20 healthy adults silently articulating 100 English words across five sessions each, totaling 10,000 four-second trials. Signals were acquired at 2048 Hz with a BioSemi ActiveTwo system, filtered, downsampled to 512 Hz, and converted to BIDS-EMG format. The data support research on sEMG-based silent speech interfaces and few-shot vocabulary registration.",
+  "methods_description": "Six facial/submental sEMG channels were recorded with a BioSemi ActiveTwo system at 2048 Hz, referenced to the nasal sidewall. Data were notch-filtered and bandpass-filtered (20-210 Hz, 2nd-order Butterworth), downsampled to 512 Hz, and segmented into 4 s trials of silently articulated words. Each participant completed 5 sessions of 100 words. Written informed consent was obtained under IRB approval from Hanyang University.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Hyeseong Jeon": {
       "orcid": "0009-0006-8098-141X",
@@ -28,6 +33,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "silent speech interface"
+    },
+    {
+      "term": "silent articulation"
+    },
+    {
+      "term": "speech recognition"
+    },
+    {
+      "term": "BIDS-EMG"
+    },
+    {
+      "term": "few-shot learning"
+    },
+    {
+      "term": "facial EMG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.33335820.v2",
@@ -37,7 +69,7 @@
     {
       "identifier": "10.21203/rs.3.rs-10426456/v1",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001437",
@@ -50,14 +82,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Surface EMG Dataset for Silent Speech Recognition",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "352 MB (101 files)"
   ],
@@ -66,35 +95,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains preprocessed 6-channel facial and submental surface electromyography (sEMG) recordings acquired during silent articulation of 100 English words by 20 healthy adults, with 5 sessions per participant and 10,000 four-second trials in total. It is intended for developing silent speech interfaces and recognition algorithms. The data are converted to BIDS-EMG (24-bit BDF) with word-level event annotations from an upstream Figshare release.",
-  "methods_description": "Signals were recorded with a BioSemi ActiveTwo system at 2048 Hz from 6 facial/submental electrodes referenced to the nasal sidewall. Upstream processing applied a 2nd-order Butterworth notch filter and a 20-210 Hz bandpass filter, downsampled to 512 Hz, and segmented into 4 s trials. Each participant completed 5 sessions of 100 silently articulated words.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Speech",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Facial Muscles",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "surface EMG"
-    },
-    {
-      "term": "silent speech recognition"
-    },
-    {
-      "term": "silent speech interface"
-    },
-    {
-      "term": "BIDS-EMG"
-    }
-  ],
-  "source_hash": "125486e269c60837abb1dafa3d491eac22c6f958f6dc1dfbcfc682effbc5d79b"
+  "source_hash": "9d4f0b0fb394a1564096bb927515b4d2918e4c11e547307e22551ebc688e1dec"
 }
